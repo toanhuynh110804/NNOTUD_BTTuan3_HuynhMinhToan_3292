@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bảng quản lý sản phẩm - Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Bảng quản lý sản phẩm</h1>
+
+      <div class="controls">
+        <label> Tìm theo title: <input id="search" placeholder="Nhập title..." /></label>
+        <label>Hiển thị mỗi trang:
+          <select id="pageSize">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+          </select>
+        </label>
+        <div class="sorts">
+          <button id="sortPrice">Giá ▲/▼</button>
+          <button id="sortName">Tên A/Đ</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="productsTable">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Hình</th>
+              <th>Tiêu đề</th>
+              <th>Giá</th>
+              <th>Danh mục</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <button id="prev">Trước</button>
+        <span id="pageInfo">1 / 1</span>
+        <button id="next">Sau</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
